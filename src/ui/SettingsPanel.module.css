@@ -1,0 +1,43 @@
+.panel { overflow: auto; min-height: 0; flex: 1; background: #fff; }
+.group { padding: 16px 18px; border-bottom: 1px solid var(--border); }
+.group:last-child { border-bottom: none; }
+.group h3 { margin: 0 0 12px; font-size: 15px; font-weight: 720; letter-spacing: -.01em; }
+.groupTitle { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.field { display: flex; flex-direction: column; min-width: 0; gap: 6px; color: #484f6b; font-size: 13px; font-weight: 630; }
+.group > .field + .field, .group > .field + .columns, .group > .columns + .field,
+.columns + .columns, .roleCard > .columns { margin-top: 11px; }
+.field > input, .field select, .colorControl {
+  width: 100%; min-width: 0; height: 35px; border: 1px solid #dfe2ee;
+  border-radius: 6px; background: #fafbfe; color: #292f4d; padding: 5px 8px;
+  font-size: 14px; font-weight: 520;
+}
+.field select {
+  appearance: none;
+  padding-right: 23px;
+  background: linear-gradient(45deg, transparent 53%, #626881 54% 68%, transparent 69%) right 13px center / 5px 6px no-repeat,
+    linear-gradient(-45deg, transparent 53%, #626881 54% 68%, transparent 69%) right 8px center / 5px 6px no-repeat #fafbfe;
+}
+.field > input[aria-invalid] { border-color: #b94a61; }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: start; }
+.margins { margin-top: 4px; padding: 7px 0; }
+.margins summary { cursor: pointer; color: #484f6b; font-size: 14px; font-weight: 630; }
+.margins .columns { margin-top: 9px; }
+.check { display: flex; align-items: center; justify-content: space-between; min-height: 34px; font-size: 14px; color: #484f6b; font-weight: 630; }
+.check input { width: 17px; height: 17px; accent-color: var(--primary); }
+.roleCard { padding: 10px; margin-top: 10px; background: #f5f5fc; border: 1px solid #e8e8f6; border-radius: 8px; }
+.roleCard .field > span:first-child { white-space: normal; }
+.colorControl { display: flex; align-items: center; gap: 6px; font: 11px ui-monospace, monospace; }
+.colorControl input { width: 25px; height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.textButton {
+  border: 0; background: transparent; padding: 4px 0; color: var(--primary-dark);
+  font-size: 13px; font-weight: 650; white-space: nowrap;
+}
+.textButton:hover { text-decoration: underline; text-underline-offset: 3px; }
+.textButton:disabled { color: #666d88; opacity: .7; text-decoration: none; }
+.fileButton {
+  min-height: 35px; border: 1px solid #dfe2ee; background: #fafbfe; color: #343a58;
+  border-radius: 6px; padding: 5px; font-size: 13px; font-weight: 650;
+}
+.fileButton:hover { border-color: #bfc0e2; background: #f3f2ff; }
+.invalid, .feedback { font-size: 12px; line-height: 1.35; color: #a22d45; }
+.feedback { color: #216247; }
